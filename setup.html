@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Setup | Shonk's Pocket Mojave</title>
   <meta name="description" content="A New Vegas on Android guide for GameNative, Droid Mod Loader, and handheld tinkering.">
-  <link rel="stylesheet" href="assets/site.css?v=12">
+  <link rel="stylesheet" href="assets/site.css?v=13">
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -22,7 +22,11 @@
 <a href="report.html" class="">Reports</a>
 <a href="compatibility.html" class="">Compatibility</a>
 <a href="glossary.html" class="">Glossary</a>
-      </nav>
+
+      <form class="site-search" role="search" aria-label="Search this guide">
+        <input type="search" id="site-search-input" placeholder="Search" aria-label="Search this guide" aria-controls="site-search-results" autocomplete="off">
+        <ul id="site-search-results" class="search-results" hidden></ul>
+      </form>
     </div>
   </header>
   <main class="container" id="content" tabindex="-1">
@@ -87,16 +91,16 @@
 <p>Use a simple GameNative setup first. Do not change drivers, wrappers, resolution, and mods all at the same time.</p>
 
 <div class="card-grid">
-  <article class="card"><h3>GameNative build</h3><p>GameNative 1.0.0 latest release.</p></article>
-  <article class="card"><h3>Resolution</h3><p><code>1280x720</code></p></article>
-  <article class="card"><h3>Executable</h3><p><code>nvse_loader.exe</code> after xNVSE is installed.</p></article>
-  <article class="card"><h3>Wine / Proton</h3><p>Proton 10 ARM64EC.</p></article>
-  <article class="card"><h3>Emulator</h3><p>FEXCore.</p></article>
-  <article class="card"><h3>Renderer</h3><p>DXVK.</p></article>
-  <article class="card"><h3>Driver</h3><p>Turnip driver matched to your device.</p></article>
-  <article class="card"><h3>Present mode</h3><p>Mailbox.</p></article>
-  <article class="card"><h3>Frame target</h3><p>60 FPS.</p></article>
-  <article class="card"><h3>Storage</h3><p>Shared storage outside GameNative App Storage. Internal shared storage is preferred when possible.</p></article>
+  <article class="card"><h2>GameNative build</h2><p>GameNative 1.0.0 latest release.</p></article>
+  <article class="card"><h2>Resolution</h2><p><code>1280x720</code></p></article>
+  <article class="card"><h2>Executable</h2><p><code>nvse_loader.exe</code> after xNVSE is installed.</p></article>
+  <article class="card"><h2>Wine / Proton</h2><p>Proton 10 ARM64EC.</p></article>
+  <article class="card"><h2>Emulator</h2><p>FEXCore.</p></article>
+  <article class="card"><h2>Renderer</h2><p>DXVK.</p></article>
+  <article class="card"><h2>Driver</h2><p>Turnip driver matched to your device.</p></article>
+  <article class="card"><h2>Present mode</h2><p>Mailbox.</p></article>
+  <article class="card"><h2>Frame target</h2><p>60 FPS.</p></article>
+  <article class="card"><h2>Storage</h2><p>Shared storage outside GameNative App Storage. Internal shared storage is preferred when possible.</p></article>
 </div>
 <div class="callout warning">
   <h3>Proton 11 ARM64EC warning</h3>
@@ -248,6 +252,8 @@ document.addEventListener('DOMContentLoaded', () => {
       <br>This guide is unofficial and does not redistribute any game files or mods. Read each mod page before installing.
     </div>
   </footer>
-  <script src="copy.js?v=12" defer></script>
+  <script src="copy.js?v=13" defer></script>
+  <script src="search-index.js?v=13" defer></script>
+  <script src="search.js?v=13" defer></script>
 </body>
 </html>

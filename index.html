@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home | Shonk's Pocket Mojave</title>
   <meta name="description" content="A New Vegas on Android guide for GameNative, Droid Mod Loader, and handheld tinkering.">
-  <link rel="stylesheet" href="assets/site.css?v=12">
+  <link rel="stylesheet" href="assets/site.css?v=13">
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -22,7 +22,11 @@
 <a href="report.html" class="">Reports</a>
 <a href="compatibility.html" class="">Compatibility</a>
 <a href="glossary.html" class="">Glossary</a>
-      </nav>
+
+      <form class="site-search" role="search" aria-label="Search this guide">
+        <input type="search" id="site-search-input" placeholder="Search" aria-label="Search this guide" aria-controls="site-search-results" autocomplete="off">
+        <ul id="site-search-results" class="search-results" hidden></ul>
+      </form>
     </div>
   </header>
   <main class="container" id="content" tabindex="-1">
@@ -49,9 +53,9 @@
   </a>
 </section>
 <section class="card-grid">
-  <article class="card"><h3>Built for handhelds</h3><p>Targets Android phones and handhelds first. Desktop guides are useful, but mobile has different storage, driver, and testing problems.</p></article>
-  <article class="card"><h3>DML first</h3><p>Mod installation is written around <a href="https://github.com/CyberShonk/DroidModLoader">Droid Mod Loader</a>. PC tools are used only where they still make sense.</p></article>
-  <article class="card"><h3>No LOD pass yet</h3><p>LOD generation and large visual toolchains are separate projects. This guide keeps them out until they have a clean mobile path.</p></article>
+  <article class="card"><h2>Built for handhelds</h2><p>Targets Android phones and handhelds first. Desktop guides are useful, but mobile has different storage, driver, and testing problems.</p></article>
+  <article class="card"><h2>DML first</h2><p>Mod installation is written around <a href="https://github.com/CyberShonk/DroidModLoader">Droid Mod Loader</a>. PC tools are used only where they still make sense.</p></article>
+  <article class="card"><h2>No LOD pass yet</h2><p>LOD generation and large visual toolchains are separate projects. This guide keeps them out until they have a clean mobile path.</p></article>
 </section>
 <div class="callout notice learning-card">
   <h3>New to Android modding?</h3>
@@ -71,7 +75,7 @@
   <p>DML should deploy to the game <code>Data</code> folder, not the game root.</p>
 </div>
 <div class="card-grid">
-  <article class="card"><h3>Game</h3><p>Fallout: New Vegas Ultimate Edition.</p></article><article class="card"><h3>Platform</h3><p>Android through GameNative or a similar Windows-container app.</p></article><article class="card"><h3>Mod manager</h3><p><a href="https://github.com/CyberShonk/DroidModLoader">Droid Mod Loader</a> handles Android-side import, priority, deployment, load order review, and plugin-file writing.</p></article><article class="card"><h3>Downloads</h3><p>Manual downloads from Nexus, ModDB, GitHub, or the listed mod page.</p></article>
+  <article class="card"><h2>Game</h2><p>Fallout: New Vegas Ultimate Edition.</p></article><article class="card"><h2>Platform</h2><p>Android through GameNative or a similar Windows-container app.</p></article><article class="card"><h2>Mod manager</h2><p><a href="https://github.com/CyberShonk/DroidModLoader">Droid Mod Loader</a> handles Android-side import, priority, deployment, load order review, and plugin-file writing.</p></article><article class="card"><h2>Downloads</h2><p>Manual downloads from Nexus, ModDB, GitHub, or the listed mod page.</p></article>
 </div>
 <h2>Vanilla check</h2>
 <ol class="checklist">
@@ -83,14 +87,14 @@
 </ol>
 <h2>Guide pages</h2>
 <div class="card-grid">
-  <article class="card"><h3><a href="setup.html">Setup</a></h3><p>GameNative, shared storage, DML profile setup, BethINI Pie, and performance tracking.</p></article>
-  <article class="card"><h3><a href="mods.html">Mod List</a></h3><p>Required preparation, utilities, core fixes, UI, performance choices, and optional additions.</p></article>
-  <article class="card"><h3><a href="load-order.html">Load Order</a></h3><p>LOOT as a check, DML load order review, starter <code>loadorder.txt</code>, and starter <code>plugins.txt</code>.</p></article>
-  <article class="card"><h3><a href="avoid.html">Avoid</a></h3><p>Tools and mod categories that are not a good fit for this mobile guide right now.</p></article>
-  <article class="card"><h3><a href="changelog.html">Changelog</a></h3><p>Dated guide changes, mod-list changes, removals, compatibility warnings, and save-safety notes.</p></article>
-  <article class="card"><h3><a href="report.html">Reports</a></h3><p>Tester report format and GitHub issue instructions.</p></article>
-  <article class="card"><h3><a href="compatibility.html">Compatibility</a></h3><p>Device profiles, verified-device rules, and the copyable report template for Android compatibility results.</p></article>
-  <article class="card"><h3><a href="glossary.html">Glossary</a></h3><p>Plain-language definitions for GameNative, DML, Proton/Wine, FEXCore, DXVK, load order, plugin files, shared storage, and report status labels.</p></article>
+  <article class="card"><h2><a href="setup.html">Setup</a></h2><p>GameNative, shared storage, DML profile setup, BethINI Pie, and performance tracking.</p></article>
+  <article class="card"><h2><a href="mods.html">Mod List</a></h2><p>Required preparation, utilities, core fixes, UI, performance choices, and optional additions.</p></article>
+  <article class="card"><h2><a href="load-order.html">Load Order</a></h2><p>LOOT as a check, DML load order review, starter <code>loadorder.txt</code>, and starter <code>plugins.txt</code>.</p></article>
+  <article class="card"><h2><a href="avoid.html">Avoid</a></h2><p>Tools and mod categories that are not a good fit for this mobile guide right now.</p></article>
+  <article class="card"><h2><a href="changelog.html">Changelog</a></h2><p>Dated guide changes, mod-list changes, removals, compatibility warnings, and save-safety notes.</p></article>
+  <article class="card"><h2><a href="report.html">Reports</a></h2><p>Tester report format and GitHub issue instructions.</p></article>
+  <article class="card"><h2><a href="compatibility.html">Compatibility</a></h2><p>Device profiles, verified-device rules, and the copyable report template for Android compatibility results.</p></article>
+  <article class="card"><h2><a href="glossary.html">Glossary</a></h2><p>Plain-language definitions for GameNative, DML, Proton/Wine, FEXCore, DXVK, load order, plugin files, shared storage, and report status labels.</p></article>
 </div>
 <h2>Credits</h2>
 <p>Shonk / SeanBottoms, SavageTheUnicorn, EmOkono, 420FalloutMac, Medusa, and <a href="https://www.nexusmods.com/profile/deno46?gameId=110">Deno46</a>.</p>
@@ -107,6 +111,8 @@
       <br>This guide is unofficial and does not redistribute any game files or mods. Read each mod page before installing.
     </div>
   </footer>
-  <script src="copy.js?v=12" defer></script>
+  <script src="copy.js?v=13" defer></script>
+  <script src="search-index.js?v=13" defer></script>
+  <script src="search.js?v=13" defer></script>
 </body>
 </html>

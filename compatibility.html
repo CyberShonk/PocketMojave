@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Compatibility | Shonk's Pocket Mojave</title>
   <meta name="description" content="A New Vegas on Android guide for GameNative, Droid Mod Loader, and handheld tinkering.">
-  <link rel="stylesheet" href="assets/site.css?v=12">
+  <link rel="stylesheet" href="assets/site.css?v=13">
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -22,7 +22,11 @@
 <a href="report.html" class="">Reports</a>
 <a href="compatibility.html" class="active">Compatibility</a>
 <a href="glossary.html" class="">Glossary</a>
-      </nav>
+
+      <form class="site-search" role="search" aria-label="Search this guide">
+        <input type="search" id="site-search-input" placeholder="Search" aria-label="Search this guide" aria-controls="site-search-results" autocomplete="off">
+        <ul id="site-search-results" class="search-results" hidden></ul>
+      </form>
     </div>
   </header>
   <main class="container" id="content" tabindex="-1">
@@ -82,12 +86,12 @@
 </div>
 <h2>Status labels</h2>
 <div class="card-grid">
-  <article class="card"><h3>Verified working</h3><p>Launch, menu, in-game load, and 15-minute play test passed with useful version details.</p></article>
-  <article class="card"><h3>Working with issues</h3><p>Playable, but crashes, graphics, audio, input, heat, or performance problems are documented.</p></article>
-  <article class="card"><h3>Boots only</h3><p>The game opens or reaches the menu, but gameplay is not proven.</p></article>
-  <article class="card"><h3>Unstable</h3><p>Runs sometimes, but crashes or breaks often enough that it should not be called working.</p></article>
-  <article class="card"><h3>Not working</h3><p>Fails to launch, fails to reach the menu, or cannot load into the required start area.</p></article>
-  <article class="card"><h3>Needs retest</h3><p>The report is old, incomplete, or affected by changed GameNative, Turnip, DML, DXVK, Proton/Wine, or FEXCore versions.</p></article>
+  <article class="card"><h2>Verified working</h2><p>Launch, menu, in-game load, and 15-minute play test passed with useful version details.</p></article>
+  <article class="card"><h2>Working with issues</h2><p>Playable, but crashes, graphics, audio, input, heat, or performance problems are documented.</p></article>
+  <article class="card"><h2>Boots only</h2><p>The game opens or reaches the menu, but gameplay is not proven.</p></article>
+  <article class="card"><h2>Unstable</h2><p>Runs sometimes, but crashes or breaks often enough that it should not be called working.</p></article>
+  <article class="card"><h2>Not working</h2><p>Fails to launch, fails to reach the menu, or cannot load into the required start area.</p></article>
+  <article class="card"><h2>Needs retest</h2><p>The report is old, incomplete, or affected by changed GameNative, Turnip, DML, DXVK, Proton/Wine, or FEXCore versions.</p></article>
 </div>
 <h2>What to submit</h2>
 <p>Submit reports through the <a href="report.html">Reports</a> page. Include screenshots when useful, but write the version numbers in text too.</p>
@@ -155,6 +159,8 @@ Evidence links/screenshots/logs:
       <br>This guide is unofficial and does not redistribute any game files or mods. Read each mod page before installing.
     </div>
   </footer>
-  <script src="copy.js?v=12" defer></script>
+  <script src="copy.js?v=13" defer></script>
+  <script src="search-index.js?v=13" defer></script>
+  <script src="search.js?v=13" defer></script>
 </body>
 </html>

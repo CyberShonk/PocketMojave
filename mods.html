@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mod List | Shonk's Pocket Mojave</title>
   <meta name="description" content="A New Vegas on Android guide for GameNative, Droid Mod Loader, and handheld tinkering.">
-  <link rel="stylesheet" href="assets/site.css?v=12">
+  <link rel="stylesheet" href="assets/site.css?v=13">
   
 </head>
 <body>
@@ -23,12 +23,16 @@
 <a href="report.html" class="">Reports</a>
 <a href="compatibility.html" class="">Compatibility</a>
 <a href="glossary.html" class="">Glossary</a>
-      </nav>
+
+      <form class="site-search" role="search" aria-label="Search this guide">
+        <input type="search" id="site-search-input" placeholder="Search" aria-label="Search this guide" aria-controls="site-search-results" autocomplete="off">
+        <ul id="site-search-results" class="search-results" hidden></ul>
+      </form>
     </div>
   </header>
   <main class="container" id="content" tabindex="-1">
 <section class="hero"><h1>Mod List</h1><p class="lead">Install the sections in order. The layout matches the companion guide, but the actual mod choices stay specific to Pocket Mojave.</p></section>
-<section class="callout notice"><h3>Recommended mod authors</h3><div class="card-grid"><article class="card"><h3><a href="https://www.nexusmods.com/profile/Qolore7/mods">Qolore7</a></h3><p>Recommended for modern New Vegas fixes, UI improvements, quality-of-life work, and clean alternatives that usually fit this style of list well.</p></article><article class="card"><h3><a href="https://www.nexusmods.com/profile/Stentorious/mods">Stentorious</a></h3><p>Recommended for modern New Vegas visuals, lighting, animation, and ESPless-style improvements that are worth testing on Android.</p></article></div></section>
+<section class="callout notice"><h3>Recommended mod authors</h3><div class="card-grid"><article class="card"><h2><a href="https://www.nexusmods.com/profile/Qolore7/mods">Qolore7</a></h2><p>Recommended for modern New Vegas fixes, UI improvements, quality-of-life work, and clean alternatives that usually fit this style of list well.</p></article><article class="card"><h2><a href="https://www.nexusmods.com/profile/Stentorious/mods">Stentorious</a></h2><p>Recommended for modern New Vegas visuals, lighting, animation, and ESPless-style improvements that are worth testing on Android.</p></article></div></section>
 <section class="mod-section"><h2>Before downloading mods</h2><p>Install sections in order. Use the listed file unless the note says otherwise. When a mod has optional files or special download choices, the note is listed directly under that mod.</p><div class="callout notice"><h3>Root tools warning</h3><p>Some tools belong in the game root next to <code>FalloutNV.exe</code>, not inside <code>Data</code>. This applies to both guides because xNVSE, the 4GB patcher, and some helper tools are root-level tools.</p></div></section><section class="mod-section"><h2>Required PC-side preparation</h2><p>Run these on the Windows PC copy of Fallout: New Vegas before relying on the Android/GameNative copy.</p><div class="mod-list"><article class="mod-card"><header><h3><a href="https://www.nexusmods.com/newvegas/mods/92289">Ultimate Edition ESM Fixes Remastered</a></h3><span class="badge recommended">Recommended</span></header><div class="meta"><div><strong>Main file</strong>Main Files - Ultimate Edition ESM Fixes Remastered</div><div><strong>Run on</strong>Windows PC copy first</div></div><p>This is a PC-side preparation tool, not an Android app. Run it on the Windows PC copy of Fallout: New Vegas before relying on the Android/GameNative copy. After using it, launch the PC copy once and make sure the game still starts before continuing.</p></article>
 <article class="mod-card"><header><h3><a href="https://www.nexusmods.com/newvegas/mods/65854">FNV BSA Decompressor</a></h3><span class="badge recommended">Recommended</span></header><div class="meta"><div><strong>Main file</strong>Main Files - FNV BSA Decompressor</div><div><strong>Run on</strong>Windows PC copy first</div></div><p>This is a PC-side preparation tool. Use it before transferring or relying on the Android copy. If the prepared PC copy is already broken, stop and fix that before troubleshooting GameNative or DML.</p></article></div></section><section class="mod-section"><h2>Required utilities</h2><p>Root-level tools and core dependencies that should be installed before the rest of the list.</p><div class="mod-list"><article class="mod-card"><header><h3><a href="https://www.nexusmods.com/newvegas/mods/67883">xNVSE</a></h3><span class="badge">Required</span></header><div class="meta"><div><strong>Main file</strong>Main Files - xNVSE</div></div><p>Install in the game root next to <code>FalloutNV.exe</code>. Launch with <code>nvse_loader.exe</code> in GameNative.</p></article>
 <article class="mod-card"><header><h3><a href="https://www.nexusmods.com/newvegas/mods/98222">GameNative FNV 4GB Patcher</a></h3><span class="badge">Required</span></header><div class="meta"><div><strong>Main file</strong>Main Files - GameNative FNV 4GB Patcher</div></div><p>For the Steam Version of the Game. Run once, keep the patched executable in the game root.</p></article>
@@ -96,6 +100,8 @@
     </div>
   </footer>
 
-  <script src="copy.js?v=12" defer></script>
+  <script src="copy.js?v=13" defer></script>
+  <script src="search-index.js?v=13" defer></script>
+  <script src="search.js?v=13" defer></script>
 </body>
 </html>

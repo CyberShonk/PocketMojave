@@ -10,6 +10,8 @@
   --code: #0b0b0b;
   --good: #9bc48a;
   --warn: #efc36d;
+  --link: #ff9387;
+  --link-hover: #ffc2bc;
 }
 
 * { box-sizing: border-box; }
@@ -175,8 +177,8 @@ h3 { margin: 0 0 8px; }
 ul, ol { padding-left: 1.35rem; }
 li { margin: 0.35rem 0; }
 
-a { color: #ff9387; }
-a:hover { color: #ffc2bc; }
+a { color: var(--link); }
+a:hover { color: var(--link-hover); }
 
 code, pre {
   background: var(--code);
@@ -216,7 +218,7 @@ pre:hover .copy-btn,
 
 /* Accessibility: visible focus + skip link */
 :where(a, button):focus-visible {
-  outline: 2px solid #ff9387;
+  outline: 2px solid var(--link);
   outline-offset: 2px;
 }
 
@@ -407,6 +409,76 @@ pre:hover .copy-btn,
   }
 }
 
+/* Client-side search */
+.site-search { position: relative; flex: 0 1 220px; }
+.site-search input {
+  width: 100%;
+  color: var(--text);
+  background: var(--panel-soft);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 12px;
+  font: inherit;
+  font-size: 0.9rem;
+}
+.search-results {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+.search-results a {
+  display: block;
+  padding: 6px 8px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.search-results a:hover { background: var(--accent-soft); }
+.search-results li { margin: 0; color: var(--muted); padding: 6px 8px; }
+
+/* Light mode: full palette swap driven by the OS preference */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #faf7f4;
+    --panel: #ffffff;
+    --panel-soft: #f1eae4;
+    --text: #24201c;
+    --muted: #5c534c;
+    --line: #d8cdc4;
+    --accent: #b23a2d;
+    --accent-soft: #f5ded9;
+    --code: #f3ede7;
+    --good: #2f7d33;
+    --warn: #8a6100;
+    --link: #9c3a2c;
+    --link-hover: #7d2b1f;
+  }
+
+  body { background: radial-gradient(circle at top, #ffffff 0, var(--bg) 48rem); }
+  .site-header { background: rgba(250, 247, 244, 0.94); }
+  .hero { background: linear-gradient(135deg, rgba(178, 58, 45, 0.10), rgba(255, 255, 255, 0.98)); }
+  .card, .mod-card, .callout, .page-nav-link, table { background: #ffffff; }
+  .warning { background: rgba(178, 58, 45, 0.10); }
+  .notice { border-color: #b39a5e; background: rgba(179, 154, 94, 0.16); }
+  .badge.optional { background: #5b4d9e; }
+  code, pre { color: #3a322c; }
+  .guide-switcher { background: rgba(255, 255, 255, 0.85); }
+  .guide-chip { background: #ffffff; }
+  .guide-chip:hover { background: rgba(178, 58, 45, 0.10); }
+  .guide-chip.current { background: rgba(178, 58, 45, 0.14); }
+  .page-nav-link:hover { background: rgba(178, 58, 45, 0.10); }
+  .site-footer { background: #f1eae4; }
+  th { background: rgba(178, 58, 45, 0.12); }
+}
+
 /* v8 layout hardening for homepage guide switcher and before-you-start cards */
 .hero + .guide-switcher {
   margin-top: 0;
@@ -442,7 +514,7 @@ pre:hover .copy-btn,
 
 .glossary-entry strong,
 .learning-card strong {
-  color: var(--accent);
+  color: var(--link);
 }
 
 details.card {

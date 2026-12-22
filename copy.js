@@ -2,6 +2,7 @@ document.querySelectorAll('pre').forEach((pre) => {
   const btn = document.createElement('button');
   btn.className = 'copy-btn';
   btn.type = 'button';
+  btn.setAttribute('aria-live', 'polite');
   btn.textContent = 'Copy';
   btn.addEventListener('click', async () => {
     const clone = pre.cloneNode(true);
