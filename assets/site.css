@@ -387,9 +387,19 @@ pre:hover .copy-btn,
 }
 
 @media (max-width: 720px) {
-  .header-inner { align-items: flex-start; flex-direction: column; }
-  .nav { justify-content: flex-start; }
-  .nav a { font-size: 0.88rem; padding: 6px 9px; }
+  /* Compact header: logo + search share row 1, nav is one scrollable row */
+  .header-inner { flex-wrap: wrap; align-items: center; gap: 10px; }
+  .logo { font-size: 0.95rem; white-space: nowrap; }
+  .site-search { flex: 1 1 auto; min-width: 0; }
+  .nav {
+    flex: 1 0 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: flex-start;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+  .nav a { flex: 0 0 auto; font-size: 0.88rem; padding: 6px 9px; white-space: nowrap; }
   .hero { padding: 20px; border-radius: 18px; }
   .mod-card header { flex-direction: column; }
   .container { width: min(100% - 20px, 1040px); }
