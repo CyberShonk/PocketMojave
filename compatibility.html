@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Compatibility | Shonk's Pocket Mojave</title>
   <meta name="description" content="A New Vegas on Android guide for GameNative, Droid Mod Loader, and handheld tinkering.">
-  <link rel="stylesheet" href="assets/site.css?v=9">
+  <link rel="stylesheet" href="assets/site.css?v=12">
 </head>
 <body>
+  <a class="skip-link" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="index.html">Shonk's Pocket Mojave</a>
-      <nav class="nav" aria-label="Main navigation">
+      <nav class="nav" aria-label="Main">
 <a href="index.html" class="">Home</a>
 <a href="setup.html" class="">Setup</a>
 <a href="mods.html" class="">Mod List</a>
@@ -24,7 +25,7 @@
       </nav>
     </div>
   </header>
-  <main class="container">
+  <main class="container" id="content" tabindex="-1">
 
 <section class="hero">
   <h1>Device Compatibility Submissions</h1>
@@ -58,7 +59,7 @@
 <p class="layout-note">The table links to JSON config files instead of repeating every GameNative field in the table.</p>
 <div class="table-scroll">
 <table>
-  <thead><tr><th>Device</th><th>Chipset</th><th>Guide</th><th>GameNative profile</th><th>DXVK</th><th>FEXCore</th><th>Turnip/driver</th><th>Status</th><th>Last tested</th><th>Notes</th></tr></thead>
+  <thead><tr><th scope="col">Device</th><th scope="col">Chipset</th><th scope="col">Guide</th><th scope="col">GameNative profile</th><th scope="col">DXVK</th><th scope="col">FEXCore</th><th scope="col">Turnip/driver</th><th scope="col">Status</th><th scope="col">Last tested</th><th scope="col">Notes</th></tr></thead>
   <tbody>
     <tr>
       <td>Snapdragon 8 Gen 2 device</td>
@@ -143,7 +144,7 @@ Evidence links/screenshots/logs:
   <li>A result where the game only runs once and then crashes on relaunch.</li>
 </ul>
 
-<nav class="page-nav" aria-label="Page navigation">
+<nav class="page-nav" aria-label="Page">
   <a class="page-nav-link prev" href="report.html"><span>&larr; Previous</span><strong>Reports</strong></a>
   <a class="page-nav-link next" href="glossary.html"><span>Next &rarr;</span><strong>Glossary</strong></a>
 </nav>
@@ -154,5 +155,6 @@ Evidence links/screenshots/logs:
       <br>This guide is unofficial and does not redistribute any game files or mods. Read each mod page before installing.
     </div>
   </footer>
+  <script src="copy.js?v=12" defer></script>
 </body>
 </html>

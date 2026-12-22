@@ -4,7 +4,9 @@ document.querySelectorAll('pre').forEach((pre) => {
   btn.type = 'button';
   btn.textContent = 'Copy';
   btn.addEventListener('click', async () => {
-    const text = pre.innerText.replace(/^Copy\n/, '');
+    const clone = pre.cloneNode(true);
+    clone.querySelectorAll('button').forEach((b) => b.remove());
+    const text = clone.textContent;
     try {
       await navigator.clipboard.writeText(text);
       btn.textContent = 'Copied';
